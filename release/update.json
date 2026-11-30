@@ -1,10 +1,10 @@
 {
-    "versionCode":  10,
-    "versionName":  "1.0.10",
+    "versionCode":  25,
+    "versionName":  "2.1.5",
     "apkUrl":  "https://github.com/deepaksp/OpenStrm/raw/main/release/app-release.apk",
-    "sha256":  "f9ea3a7baec712960ef3308a8a1145638865e34f3eacd5043c62af1546c08511",
-    "sizeBytes":  19792805,
+    "sha256":  "ddb500e2373dae4bf672fc7dfdd1b0f101ea123daa0f795783870dd9eba88736",
+    "sizeBytes":  45077578,
     "minSdk":  28,
-    "changelog":  "storage fix + detailed info, better animation and new movie/series screen",
+    "changelog":  "What\u0027s New • P2P streaming support\n• Playlist, EPG and Addon merge in Source\n• Stalker support; IPTV renamed to On Demand\n• Recent TV limited to 10; clear Continue watching in Settings\n• Onboarding; favourites land in Favourites; group search\n• Fuzzy search; folder logos; default cards in Home/related\n• Auto-play next optimised; catch-up TV updated\n• Trailer playback; default card picker",
     "mandatory":  false
 }
