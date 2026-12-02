@@ -1,10 +1,10 @@
 {
-    "versionCode":  25,
-    "versionName":  "2.1.5",
+    "versionCode":  26,
+    "versionName":  "2.1.6",
     "apkUrl":  "https://github.com/deepaksp/OpenStrm/raw/main/release/app-release.apk",
-    "sha256":  "ddb500e2373dae4bf672fc7dfdd1b0f101ea123daa0f795783870dd9eba88736",
-    "sizeBytes":  45077578,
+    "sha256":  "f182c7d327a8bc91599e362f2cc62b79b0df0deaffd8e9725bc9b518cc2e8436",
+    "sizeBytes":  45077802,
     "minSdk":  28,
-    "changelog":  "What\u0027s New • P2P streaming support\n• Playlist, EPG and Addon merge in Source\n• Stalker support; IPTV renamed to On Demand\n• Recent TV limited to 10; clear Continue watching in Settings\n• Onboarding; favourites land in Favourites; group search\n• Fuzzy search; folder logos; default cards in Home/related\n• Auto-play next optimised; catch-up TV updated\n• Trailer playback; default card picker",
+    "changelog":  "What\u0027s New • Xtream live now uses HLS automatically when your provider allows it\n• New Live stream format: Auto, HLS or MPEG-TS, per playlist\n• Available when adding, editing, and from Manage via phone\n• Fixes providers that answer .ts links with an HLS stream\n• Existing Xtream sources rebuild their links on the next update",
     "mandatory":  false
 }
