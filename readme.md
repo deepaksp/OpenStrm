@@ -10,7 +10,7 @@ So I thought everone building IPTV... why not build my own player?
 
 That's how **OpenStrm** started.
 
-While developing I though it would be good idea to support **Stremio**, so I decided to bring that subset of stremio [note it has no P2P support]. Now, alongside IPTV streaming, there's an option to enjoy Stremio content (with the required plugin).
+While developing I though it would be good idea to support **Stremio**, so I decided to bring that subset of stremio. Now, alongside IPTV streaming, there's an option to enjoy Stremio content (with the required plugin).
 
 At start I was not going to release it but after a while i though its good enough for me then someone might enjoy it or other app might add those feature after watching my app :D
 
