@@ -1,10 +1,10 @@
 {
-    "versionCode":  26,
-    "versionName":  "2.1.6",
+    "versionCode":  28,
+    "versionName":  "2.1.8",
     "apkUrl":  "https://github.com/deepaksp/OpenStrm/raw/main/release/app-release.apk",
-    "sha256":  "f182c7d327a8bc91599e362f2cc62b79b0df0deaffd8e9725bc9b518cc2e8436",
-    "sizeBytes":  45077802,
+    "sha256":  "eff359c212d83d769718ac71afbd37ff7a00a96c509edcaee7bf68ca378d9553",
+    "sizeBytes":  45263441,
     "minSdk":  28,
-    "changelog":  "What\u0027s New • Xtream live now uses HLS automatically when your provider allows it\n• New Live stream format: Auto, HLS or MPEG-TS, per playlist\n• Available when adding, editing, and from Manage via phone\n• Fixes providers that answer .ts links with an HLS stream\n• Existing Xtream sources rebuild their links on the next update",
+    "changelog":  "Background updates per source, one status pill, On Demand import progress with resume, and safer playlist refreshes.",
     "mandatory":  false
 }
