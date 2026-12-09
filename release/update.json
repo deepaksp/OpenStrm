@@ -5,6 +5,6 @@
     "sha256":  "600b9667ac7b5a9ba036fe64d0376b323ededee77ea56f3172070256432837a6",
     "sizeBytes":  45263441,
     "minSdk":  28,
-    "changelog":  "What's new\n- Background updates per source\n- One combined status pill\n- On Demand import progress and resume\n- Inline setup on an empty Home\n- An error page can no longer empty a playlist\n- The update no longer crashes at launch\nMore at github.com/deepaksp/OpenStrm/releases",
+    "changelog":  "What's new\n- Background updates per source\n- One combined status pill\n- On Demand import progress and resume\n- Inline setup on an empty Home\n- An error page can no longer empty a playlist\n- More at github.com/deepaksp/OpenStrm/releases",
     "mandatory":  false
 }
