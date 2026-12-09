@@ -5,6 +5,6 @@
     "sha256":  "eff359c212d83d769718ac71afbd37ff7a00a96c509edcaee7bf68ca378d9553",
     "sizeBytes":  45263441,
     "minSdk":  28,
-    "changelog":  "Background updates per source, one status pill, On Demand import progress with resume, and safer playlist refreshes.",
+    "changelog":  "What's new\n- Background updates per source\n- One combined status pill\n- On Demand import progress and resume\n- Faster group rail on Live TV\n- Inline setup on an empty Home\n- An error page can no longer empty a playlist",
     "mandatory":  false
 }
